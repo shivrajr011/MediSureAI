@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables (DO NOT COMMIT SENSITIVE KEYS)
+.env
+.env.*
+!.env.example
+server/.env
+
+# Build outputs
+dist/
+dist-ssr/
+build/
+
+# Uploads & Temp files
+server/uploads/*
+!server/uploads/.gitkeep
+uploads/
+*.log
+npm-debug.log*
+
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,26 @@
+{
+  "name": "medisureai-mern",
+  "version": "1.0.0",
+  "description": "MediSure AI - Agentic Self-Reflective RAG Healthcare Platform (MERN Stack)",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "seed": "npm --prefix server run seed",
+    "build:client": "npm --prefix client run build",
+    "start:server": "npm --prefix server run start"
+  },
+  "keywords": [
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs",
+    "healthcare",
+    "rag",
+    "srlm",
+    "ai-agent",
+    "vector-search"
+  ],
+  "author": "MediSureAI Team",
+  "license": "MIT"
+}
